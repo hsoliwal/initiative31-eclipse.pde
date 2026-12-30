@@ -21,7 +21,6 @@
    <bundle id="org.eclipse.pde.genericeditor.extension.tests"/>
    <bundle id="org.eclipse.pde.build.tests"/>
    <bundle id="org.eclipse.pde.ds.tests"/>
-   <bundle id="org.eclipse.pde.ua.tests"/>
    <bundle id="org.eclipse.pde.junit.runtime.tests"/>
    <category-def name="category.pde.features" label="PDE Features">
       <category name="category.pde"/>
